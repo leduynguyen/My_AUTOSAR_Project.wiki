@@ -1,1 +1,1 @@
-Welcome to the My_AUTOSAR_Project wiki!
+Welcome to the My AUTOSAR Project wiki!
